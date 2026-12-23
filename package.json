@@ -19,7 +19,7 @@
     "@worknice/whiteboard": "^0.0.2",
     "dedent": "^1.5.3",
     "js-search": "^2.0.1",
-    "next": "~15.5.9",
+    "next": "~15.5.28",
     "react": "~19.1.2",
     "react-dom": "~19.1.2",
     "temporal-polyfill": "^0.2.5",
@@ -35,5 +35,10 @@
     "eslint": "^8",
     "eslint-config-next": "~15.5.9",
     "typescript": "^5"
+  },
+  "pnpm": {
+    "overrides": {
+      "@worknice/whiteboard@0.0.2>next": "~15.5.28"
+    }
   }
 }
